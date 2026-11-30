@@ -3,7 +3,7 @@
    Índice:  1 Base · 2 Menu do topo · 3 Página inicial · 4 Rodapé
             5 Artigos · 6 Componentes dos artigos · 7 Imagens/zoom
             8 Botão voltar ao topo · 9 Telas pequenas
-            10 Tema claro/escuro · 11 Fusíveis (desenho, caixinha, tabela)
+            10 Tema claro/escuro · 11 Fusíveis (desenho, caixinha, tabela) · 12 Link para a página principal
    Para trocar as cores, mexa só nas variáveis do :root.
    ========================================================== */
 
@@ -282,7 +282,7 @@ main { flex: 1; width: 100%; max-width: 1200px; margin: 0 auto; padding: 2.5rem 
 
 /* ---------- 4. RODAPÉ ---------- */
 .site-footer { margin-top: 2rem; background: #0f172a; color: #cbd5e1; }
-.footer-inner { max-width: 1200px; margin: 0 auto; padding: 2.5rem 1.5rem; display: grid; grid-template-columns: 1.6fr repeat(3, 1fr); gap: 2rem; }
+.footer-inner { max-width: 1200px; margin: 0 auto; padding: 2.5rem 1.5rem; display: grid; grid-template-columns: minmax(220px, 1.6fr) repeat(auto-fit, minmax(130px, 1fr)); gap: 2rem; }
 .footer-brand .logo { color: #fff; }
 .footer-brand p { max-width: 260px; color: #94a3b8; font-size: .85rem; line-height: 1.6; }
 .footer-col h4 { margin: 0 0 .8rem; color: #fff; font-size: .8rem; letter-spacing: .06em; text-transform: uppercase; }
@@ -569,25 +569,33 @@ a.img-link::after { content: "\f03e"; margin-left: .35em; font-family: "Font Awe
 .fz-lig { position: absolute; left: 0; top: 0; width: 100%; height: 100%; z-index: 5; pointer-events: none; overflow: visible; }
 .fz-pop {
   position: absolute; left: 0; top: 0; z-index: 6; width: min(300px, 62%);
-  padding: 10px 30px 10px 12px; background: #fff; color: #222; border-radius: 8px;
-  box-shadow: 0 6px 22px rgba(0, 0, 0, .4); line-height: 1.35; text-align: left; cursor: pointer;
+  padding: 12px 34px 12px 14px; background: #fff; color: #222; border-radius: 12px;
+  border: 2px solid #ff9f00;                                   /* mesma cor do fusível escolhido */
+  box-shadow: 0 0 0 5px rgba(255, 159, 0, .28), 0 14px 32px rgba(0, 0, 0, .5);
+  line-height: 1.35; text-align: left; cursor: pointer;
+  animation: fz-pop-in .18s ease-out;
 }
-.fz-pop .top { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
-.fz-pop .num { font-size: 1.35rem; font-weight: 800; }
+@keyframes fz-pop-in { from { opacity: 0; transform: scale(.94) translateY(6px); } to { opacity: 1; transform: none; } }
+.fz-pop .top { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; padding-bottom: 8px; margin-bottom: 8px; border-bottom: 1px solid #e5e7eb; }
+.fz-pop .num { display: inline-grid; place-items: center; min-width: 38px; height: 34px; padding: 0 8px; border-radius: 9px; background: #16202a; color: #fff; font-size: 1.2rem; font-weight: 800; }
 .fz-pop .tp2 { font-size: .85rem; color: #6b8bb3; }
-.fz-pop .fz-amp { min-width: 46px; padding: 2px 8px; font-size: .85rem; }
-.fz-pop .nm { margin-top: 4px; font-size: .92rem; }
-.fz-pop .ds { margin-top: 2px; font-size: .8rem; color: #444; }
+.fz-pop .fz-amp { min-width: 52px; padding: 4px 10px; border-radius: 6px; font-size: 1rem; }
+.fz-pop .nm { margin-top: 0; font-size: 1rem; }
+.fz-pop .nm b { font-size: 1.15rem; }
+.fz-pop .ds { margin-top: 3px; font-size: .86rem; color: #3b4350; }
 .fz-pop .fz-ref { display: inline; border: 0; padding: 0; margin: 0; color: #222; }
 .fz-pop .fz-ref i { color: #667; }
 .fz-pop .fz-ref i::before { content: " ("; }
 .fz-pop .fz-ref i::after { content: ")"; }
 .fz-pop .x { position: absolute; right: 2px; top: 0; border: 0; background: transparent; color: #333; font-size: 1.5rem; line-height: 1; padding: 4px 8px; cursor: pointer; }
 @media (max-width: 600px) {
-  .fz-pop { width: min(300px, 64%); padding: 8px 28px 8px 10px; }
-  .fz-pop .num { font-size: 1.2rem; }
-  .fz-pop .nm { font-size: .85rem; }
-  .fz-pop .ds { font-size: .75rem; }
+  .fz-pop { width: min(300px, 64%); padding: 9px 30px 9px 11px; }
+  .fz-pop .top { padding-bottom: 6px; margin-bottom: 6px; }
+  .fz-pop .num { min-width: 32px; height: 28px; font-size: 1rem; }
+  .fz-pop .fz-amp { min-width: 46px; padding: 3px 8px; font-size: .85rem; }
+  .fz-pop .nm { font-size: .88rem; }
+  .fz-pop .nm b { font-size: 1rem; }
+  .fz-pop .ds { font-size: .76rem; }
 }
 
 .fz-row { display: grid; grid-template-columns: 96px 34px 1fr; gap: 12px; align-items: start; padding: 10px 14px; border-bottom: 1px solid var(--border-color); }
@@ -620,3 +628,19 @@ a.img-link::after { content: "\f03e"; margin-left: .35em; font-family: "Font Awe
 .fz-glos dd { margin: 0; color: var(--text-muted); }
 
 :root[data-theme="dark"] .page-card .art-head { background: linear-gradient(135deg, #7c2d12 0%, #c2410c 100%); }
+
+
+/* ---------- 12. LINK "TODOS OS VEÍCULOS" (menu do topo das páginas de cada veículo) ---------- */
+.nav-voltar { flex-shrink: 0; list-style: none; }
+.nav-voltar a {
+  display: flex; align-items: center; gap: .5rem; padding: 1rem 1.2rem;
+  background: var(--surface); border-radius: var(--radius); box-shadow: var(--shadow-sm);
+  color: var(--text-main); font-size: .98rem; font-weight: 700; text-decoration: none;
+}
+.nav-voltar a i { color: var(--primary); }
+@media (min-width: 961px) {
+  .nav-voltar { display: flex; align-items: center; }
+  .nav-voltar a { padding: .38rem .8rem; background: transparent; box-shadow: none; border-radius: 8px; color: #fff; font-size: .88rem; font-weight: 600; transition: background-color .2s; }
+  .nav-voltar a i { color: #e0e7ff; }
+  .nav-voltar a:hover { background: rgba(255, 255, 255, .2); }
+}
