@@ -1,12 +1,12 @@
 /* ==========================================================
-   dados-hilux-2016.js — Hilux 2016 (Revo)
+   dados-hilux-2016.js — Hilux 2016
    Fonte: Opinautos (manual do proprietário Toyota Hilux 2016).
    Este arquivo ainda não tem desenhos das caixas (sem "img"/"hs"): quando houver o
    PDF do manual, basta acrescentar img, hs e dim em cada caixa, como no arquivo de 2013.
    Posições repetidas ganham uma chave extra (5º item) para poderem ser escolhidas.
    ========================================================== */
 
-VERSOES.push({id:"hilux-2016", site:"hilux", nome:"Hilux 2016 · Revo", geracao:"Geração Revo (AN120, AN130)",
+VERSOES.push({id:"hilux-2016", site:"hilux", nome:"Hilux 2016", geracao:"Geração (AN120, AN130)",
  fonte:"manual do proprietário Toyota Hilux 2016, via Opinautos (opinautos.com.br/br/toyota/hilux/info/fusiveis/2016).",
  caixas:[
    {nome:"Compartimento do motor (versão 1)", slug:"motor-1", nota:"A fonte lista duas versões da caixa do motor, com numeração diferente. Confira qual tem a mesma disposição da sua.", itens:[
