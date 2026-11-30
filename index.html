@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#4338ca">
-  <title>Fusíveis Toyota Hilux</title>
+  <title>Guia de Fusíveis</title>
 
   <!-- aplica o tema salvo antes de desenhar a página (evita piscar) -->
   <script>
@@ -124,7 +124,33 @@
             </div>
           </li>
 
-          <!-- 3. AJUDA -->
+          <!-- 3. VW 17-210 -->
+          <li class="nav-item">
+            <button type="button" class="nav-btn" aria-expanded="false">
+              <span><i class="fa-solid fa-truck"></i> VW 17-210</span>
+              <i class="fa-solid fa-chevron-down"></i>
+            </button>
+
+            <div class="mega-menu">
+              <div class="mega-categories-container">
+                <div class="category-group">
+                  <div class="category-title"><i class="fa-solid fa-microchip"></i> Central elétrica</div>
+                  <div class="mega-links-grid">
+                    <a href="#vw-17-210/central" class="mega-link-item">Central de relés e fusíveis</a>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Destaque Lateral -->
+              <div class="mega-explore-side">
+                <div class="explore-header-title">VW 17-210</div>
+                <div class="explore-banner"><h5>Fusíveis e relés</h5></div>
+                <a href="#vw-17-210/central" class="explore-link">Abrir a central <i class="fa-solid fa-arrow-right"></i></a>
+              </div>
+            </div>
+          </li>
+
+          <!-- 4. AJUDA -->
           <li class="nav-item">
             <button type="button" class="nav-btn" aria-expanded="false">
               <span><i class="fa-solid fa-circle-question"></i> Ajuda</span>
@@ -156,9 +182,9 @@
     <main>
       <div class="home" id="home-box">
         <section class="home-hero">
-          <span class="home-kicker"><i class="fa-solid fa-bolt"></i> Caixas de fusíveis</span>
-          <h1>Fusíveis Hilux</h1>
-          <p>Veja a posição, a amperagem e o circuito de cada fusível, com o desenho da caixa quando houver.</p>
+          <span class="home-kicker"><i class="fa-solid fa-bolt"></i> Caixas de fusíveis e relés</span>
+          <h1>Guia de Fusíveis</h1>
+          <p>Veja a posição, a amperagem e o circuito de cada fusível e relé, com o desenho da caixa quando houver.</p>
           <div class="home-search">
             <i class="fa-solid fa-magnifying-glass"></i>
             <input type="search" id="home-search" placeholder="Buscar: buzina, farol, injeção, 15A, HORN..." autocomplete="off" aria-label="Buscar fusível">
@@ -199,6 +225,15 @@
             </div>
             <a class="home-card-more" href="#hilux-2016/painel-interno">Ver as caixas da Hilux 2016 <i class="fa-solid fa-arrow-right"></i></a>
           </div>
+          <div class="home-card" style="--c:#b45309">
+            <div class="home-card-icon"><i class="fa-solid fa-truck"></i></div>
+            <h3>VW 17-210</h3>
+            <p>Central de relés e fusíveis do caminhão, com o desenho da central e a posição de cada item.</p>
+            <div class="home-chips">
+              <a href="#vw-17-210/central">Central de relés e fusíveis</a>
+            </div>
+            <a class="home-card-more" href="#vw-17-210/central">Ver a central do 17-210 <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
           <div class="home-card" style="--c:#0284c7">
             <div class="home-card-icon"><i class="fa-solid fa-circle-question"></i></div>
             <h3>Como ler a tabela</h3>
@@ -219,6 +254,7 @@
           <a href="#hilux-2013/painel-motorista-frente/10"><i class="fa-solid fa-smoking"></i> Acendedor de cigarros</a>
           <a href="#hilux-2013/painel-motorista-frente/1"><i class="fa-solid fa-plug"></i> Tomada de energia</a>
           <a href="#hilux-2013/painel-passageiro/6"><i class="fa-solid fa-window-maximize"></i> Vidros elétricos</a>
+          <a href="#vw-17-210/central/17"><i class="fa-solid fa-truck"></i> Luz de freio (17-210)</a>
         </div>
       </div>
       <article class="page-card" id="page-card" hidden></article>
@@ -235,11 +271,13 @@
           <a href="#hilux-2013/motor">Motor</a><a href="#hilux-2013/painel-motorista-frente">Painel (frente)</a><a href="#hilux-2013/painel-passageiro">Passageiro</a></div>
         <div class="footer-col"><h4>Hilux 2016</h4>
           <a href="#hilux-2016/motor-1">Motor</a><a href="#hilux-2016/painel-interno">Painel interior</a><a href="#hilux-2016/passageiros-2">Passageiros</a></div>
+        <div class="footer-col"><h4>VW 17-210</h4>
+          <a href="#vw-17-210/central">Central de relés e fusíveis</a></div>
         <div class="footer-col"><h4>Ajuda</h4>
           <a href="#ajuda/cores">Cores</a><a href="#ajuda/siglas">Siglas</a></div>
       </div>
       <div class="footer-bottom">
-        <span>© 2026. Dados dos manuais do proprietário da Hilux (2013 e 2016): confirme sempre na tampa da caixa do seu veículo.</span>
+        <span>© 2026. Dados dos manuais e treinamentos dos fabricantes: confirme sempre na tampa da caixa do seu veículo.</span>
         <a href="#">Voltar ao início</a>
       </div>
     </footer>
@@ -256,6 +294,7 @@
   <!-- JAVASCRIPT (a ordem importa: dados, páginas de fusíveis, menu) -->
   <script src="dados-hilux-2013.js" defer></script>
   <script src="dados-hilux-2016.js" defer></script>
+  <script src="dados-vw-17-210.js" defer></script>
   <script src="fusiveis.js" defer></script>
   <script src="menu.js" defer></script>
 
