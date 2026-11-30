@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#4338ca">
+  <title>Guia de Fusíveis</title>
+
+  <!-- aplica o tema salvo antes de desenhar a página (evita piscar) -->
+  <script>
+    try {
+      document.documentElement.dataset.theme = localStorage.getItem('tema') ||
+        (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+    } catch (e) {}
+  </script>
+
+  <!-- Ícones Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <link rel="stylesheet" href="comum/style.css">
+</head>
+<body>
+
+  <div class="site-wrapper">
+
+    <!-- NAVBAR -->
+    <header class="site-header">
+      <div class="nav-container">
+        <a href="#" class="logo">
+          <i class="fa-solid fa-house"></i>
+          <span>Início</span>
+        </a>
+
+        <button type="button" class="mobile-toggle" id="mobile-toggle-btn" aria-expanded="false" aria-controls="main-nav">
+          <i class="fa-solid fa-bars"></i>
+          <span class="toggle-label">Menu</span>
+        </button>
+
+        <ul class="main-nav" id="main-nav">
+
+          <!-- 1. TOYOTA HILUX 2013 -->
+          <li class="nav-item">
+            <button type="button" class="nav-btn" aria-expanded="false">
+              <span><i class="fa-solid fa-bolt"></i> Hilux 2013 · Vigo</span>
+              <i class="fa-solid fa-chevron-down"></i>
+            </button>
+
+            <div class="mega-menu">
+              <div class="mega-categories-container">
+
+                <!-- Motor -->
+                <div class="category-group">
+                  <div class="category-title"><i class="fa-solid fa-car-battery"></i> Compartimento do motor</div>
+                  <div class="mega-links-grid">
+                    <a href="hilux/index.html#hilux-2013/motor" class="mega-link-item">Caixa do motor (1 a 35)</a>
+                  </div>
+                </div>
+
+                <!-- Painel -->
+                <div class="category-group">
+                  <div class="category-title"><i class="fa-solid fa-gauge"></i> Painel de instrumentos</div>
+                  <div class="mega-links-grid">
+                    <a href="hilux/index.html#hilux-2013/painel-motorista-frente" class="mega-link-item">Lado do motorista (frente)</a>
+                    <a href="hilux/index.html#hilux-2013/painel-motorista-traseira" class="mega-link-item">Lado do motorista (traseira)</a>
+                    <a href="hilux/index.html#hilux-2013/painel-passageiro" class="mega-link-item">Lado do passageiro</a>
+                  </div>
+                </div>
+
+              </div>
+
+              <!-- Destaque Lateral -->
+              <div class="mega-explore-side">
+                <div class="explore-header-title">Hilux 2013</div>
+                <div class="explore-banner"><h5>Todas as caixas</h5></div>
+                <a href="hilux/index.html#hilux-2013/motor" class="explore-link">Começar pela caixa do motor <i class="fa-solid fa-arrow-right"></i></a>
+              </div>
+            </div>
+          </li>
+
+          <!-- 2. TOYOTA HILUX 2016 -->
+          <li class="nav-item">
+            <button type="button" class="nav-btn" aria-expanded="false">
+              <span><i class="fa-solid fa-bolt"></i> Hilux 2016 · Revo</span>
+              <i class="fa-solid fa-chevron-down"></i>
+            </button>
+
+            <div class="mega-menu">
+              <div class="mega-categories-container">
+
+                <!-- Motor -->
+                <div class="category-group">
+                  <div class="category-title"><i class="fa-solid fa-car-battery"></i> Compartimento do motor</div>
+                  <div class="mega-links-grid">
+                    <a href="hilux/index.html#hilux-2016/motor-1" class="mega-link-item">Caixa do motor (versão 1)</a>
+                    <a href="hilux/index.html#hilux-2016/motor-2" class="mega-link-item">Caixa do motor (versão 2)</a>
+                  </div>
+                </div>
+
+                <!-- Painel -->
+                <div class="category-group">
+                  <div class="category-title"><i class="fa-solid fa-gauge"></i> Painel de instrumentos</div>
+                  <div class="mega-links-grid">
+                    <a href="hilux/index.html#hilux-2016/painel-interno" class="mega-link-item">Painel de fusíveis interior</a>
+                    <a href="hilux/index.html#hilux-2016/rele-painel-4" class="mega-link-item">Relé do painel nº 4</a>
+                  </div>
+                </div>
+
+                <!-- Passageiros -->
+                <div class="category-group">
+                  <div class="category-title"><i class="fa-solid fa-couch"></i> Cabine</div>
+                  <div class="mega-links-grid">
+                    <a href="hilux/index.html#hilux-2016/passageiros-2" class="mega-link-item">Compartimento dos passageiros nº 2</a>
+                  </div>
+                </div>
+
+              </div>
+
+              <!-- Destaque Lateral -->
+              <div class="mega-explore-side">
+                <div class="explore-header-title">Hilux 2016</div>
+                <div class="explore-banner"><h5>Todas as caixas</h5></div>
+                <a href="hilux/index.html#hilux-2016/painel-interno" class="explore-link">Começar pelo painel interior <i class="fa-solid fa-arrow-right"></i></a>
+              </div>
+            </div>
+          </li>
+
+          <!-- 3. CAMINHÃO VW 17-210 -->
+          <li class="nav-item">
+            <button type="button" class="nav-btn" aria-expanded="false">
+              <span><i class="fa-solid fa-truck"></i> VW 17-210</span>
+              <i class="fa-solid fa-chevron-down"></i>
+            </button>
+
+            <div class="mega-menu">
+              <div class="mega-categories-container">
+                <div class="category-group">
+                  <div class="category-title"><i class="fa-solid fa-microchip"></i> Central elétrica</div>
+                  <div class="mega-links-grid">
+                    <a href="vw-17-210/index.html#vw-17-210/central" class="mega-link-item">Central de relés e fusíveis</a>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Destaque Lateral -->
+              <div class="mega-explore-side">
+                <div class="explore-header-title">VW 17-210</div>
+                <div class="explore-banner"><h5>Fusíveis e relés</h5></div>
+                <a href="vw-17-210/index.html#vw-17-210/central" class="explore-link">Abrir a central <i class="fa-solid fa-arrow-right"></i></a>
+              </div>
+            </div>
+          </li>
+        </ul>
+
+        <button type="button" class="theme-btn" id="theme-btn" aria-label="Mudar para o tema escuro">
+          <i class="fa-solid fa-moon"></i><span class="theme-label">Modo escuro</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- CONTEÚDO PRINCIPAL -->
+    <main>
+      <div class="home" id="home-box">
+        <section class="home-hero">
+          <span class="home-kicker"><i class="fa-solid fa-bolt"></i> Caixas de fusíveis e relés</span>
+          <h1>Guia de Fusíveis</h1>
+          <p>Escolha o veículo e veja a posição, a amperagem e o circuito de cada fusível e relé, com o desenho da caixa.</p>
+          <div class="home-search">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <input type="search" id="home-search" placeholder="Buscar em todos os veículos: buzina, farol, luz de freio, 15A..." autocomplete="off" aria-label="Buscar fusível">
+            <div class="home-results" id="home-results" hidden></div>
+          </div>
+        </section>
+
+        <section class="home-stats">
+          <div><strong id="st-veiculos">2</strong><span>Veículos</span></div>
+          <div><strong id="st-versoes">3</strong><span>Versões</span></div>
+          <div><strong id="st-fusiveis">223</strong><span>Fusíveis</span></div>
+        </section>
+
+        <h2 class="home-title">Escolha um veículo</h2>
+        <div class="home-grid">
+          <div class="home-card" style="--c:#4f46e5">
+            <div class="home-card-icon"><i class="fa-solid fa-truck-pickup"></i></div>
+            <h3>Toyota Hilux</h3>
+            <p>Caixas de fusíveis e relés do compartimento do motor e do painel, com o desenho de cada caixa.</p>
+            <div class="home-chips">
+              <a href="hilux/index.html#hilux-2013/motor">Hilux 2013 · Vigo</a>
+              <a href="hilux/index.html#hilux-2016/painel-interno">Hilux 2016 · Revo</a>
+            </div>
+            <a class="home-card-more" href="hilux/index.html">Abrir as páginas da Hilux <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+          <div class="home-card" style="--c:#b45309">
+            <div class="home-card-icon"><i class="fa-solid fa-truck"></i></div>
+            <h3>VW 17-210</h3>
+            <p>Central de relés e fusíveis do caminhão, com o desenho da central e a posição de cada item.</p>
+            <div class="home-chips">
+              <a href="vw-17-210/index.html#vw-17-210/central">Central de relés e fusíveis</a>
+            </div>
+            <a class="home-card-more" href="vw-17-210/index.html">Abrir a página do 17-210 <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </div>
+
+        <h2 class="home-title">Mais consultados</h2>
+        <div class="home-quick">
+          <a href="hilux/index.html#hilux-2013/motor/5"><i class="fa-solid fa-bullhorn"></i> Buzina (Hilux 2013)</a>
+          <a href="hilux/index.html#hilux-2013/motor/4"><i class="fa-solid fa-lightbulb"></i> Faróis de neblina (Hilux 2013)</a>
+          <a href="hilux/index.html#hilux-2013/painel-motorista-frente/7"><i class="fa-solid fa-droplet"></i> Limpador do para-brisa (Hilux 2013)</a>
+          <a href="vw-17-210/index.html#vw-17-210/central/17"><i class="fa-solid fa-truck"></i> Luz de freio (17-210)</a>
+        </div>
+      </div>
+    </main>
+
+    <!-- RODAPÉ -->
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <a href="#" class="logo"><i class="fa-solid fa-gears"></i><span>Guia de Fusíveis</span></a>
+          <p>Consulta rápida da posição e da amperagem dos fusíveis, para oficina e para o dia a dia.</p>
+        </div>
+        <div class="footer-col"><h4>Toyota Hilux</h4>
+          <a href="hilux/index.html">Hilux 2013 e 2016</a></div>
+        <div class="footer-col"><h4>Caminhões</h4>
+          <a href="vw-17-210/index.html">VW 17-210</a></div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026. Dados dos manuais e treinamentos dos fabricantes: confirme sempre na tampa da caixa do seu veículo.</span>
+        <a href="#">Voltar ao início</a>
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- BOTÃO FLUTUANTE DE ROLAR PARA CIMA -->
+  <div class="floating-container">
+    <button class="float-btn" id="btn-top" title="Voltar ao Topo" aria-label="Voltar ao topo">
+      <i class="fa-solid fa-arrow-up"></i>
+    </button>
+  </div>
+
+  <!-- JAVASCRIPT (a ordem importa: base, dados, fusíveis, menu, página) -->
+  <script src="comum/base.js" defer></script>
+  <script src="hilux/dados-hilux-2013.js" defer></script>
+  <script src="hilux/dados-hilux-2016.js" defer></script>
+  <script src="vw-17-210/dados-vw-17-210.js" defer></script>
+  <script src="comum/fusiveis.js" defer></script>
+  <script src="comum/nav.js" defer></script>
+  <script src="comum/portal.js" defer></script>
+
+</body>
+</html>

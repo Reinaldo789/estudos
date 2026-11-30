@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#4338ca">
+  <title>Fusíveis VW 17-210</title>
+
+  <!-- aplica o tema salvo antes de desenhar a página (evita piscar) -->
+  <script>
+    try {
+      document.documentElement.dataset.theme = localStorage.getItem('tema') ||
+        (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+    } catch (e) {}
+  </script>
+
+  <!-- Ícones Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <link rel="stylesheet" href="../comum/style.css">
+</head>
+<body>
+
+  <div class="site-wrapper">
+
+    <!-- NAVBAR -->
+    <header class="site-header">
+      <div class="nav-container">
+        <a href="#" class="logo">
+          <i class="fa-solid fa-house"></i>
+          <span>Início</span>
+        </a>
+
+        <button type="button" class="mobile-toggle" id="mobile-toggle-btn" aria-expanded="false" aria-controls="main-nav">
+          <i class="fa-solid fa-bars"></i>
+          <span class="toggle-label">Menu</span>
+        </button>
+
+        <ul class="main-nav" id="main-nav">
+
+          <li class="nav-voltar"><a href="../index.html"><i class="fa-solid fa-arrow-left"></i> Todos os veículos</a></li>
+
+          <!-- 3. VW 17-210 -->
+          <li class="nav-item">
+            <button type="button" class="nav-btn" aria-expanded="false">
+              <span><i class="fa-solid fa-truck"></i> VW 17-210</span>
+              <i class="fa-solid fa-chevron-down"></i>
+            </button>
+
+            <div class="mega-menu">
+              <div class="mega-categories-container">
+                <div class="category-group">
+                  <div class="category-title"><i class="fa-solid fa-microchip"></i> Central elétrica</div>
+                  <div class="mega-links-grid">
+                    <a href="#vw-17-210/central" class="mega-link-item">Central de relés e fusíveis</a>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Destaque Lateral -->
+              <div class="mega-explore-side">
+                <div class="explore-header-title">VW 17-210</div>
+                <div class="explore-banner"><h5>Fusíveis e relés</h5></div>
+                <a href="#vw-17-210/central" class="explore-link">Abrir a central <i class="fa-solid fa-arrow-right"></i></a>
+              </div>
+            </div>
+          </li>
+
+          <!-- 4. AJUDA -->
+          <li class="nav-item">
+            <button type="button" class="nav-btn" aria-expanded="false">
+              <span><i class="fa-solid fa-circle-question"></i> Ajuda</span>
+              <i class="fa-solid fa-chevron-down"></i>
+            </button>
+
+            <div class="mega-menu">
+              <div class="mega-categories-container">
+                <div class="category-group">
+                  <div class="category-title"><i class="fa-solid fa-book"></i> Como ler a tabela</div>
+                  <div class="mega-links-grid">
+                    <a href="#ajuda/cores" class="mega-link-item">Cores dos fusíveis</a>
+                    <a href="#ajuda/siglas" class="mega-link-item">Significado das siglas</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </li>
+        </ul>
+
+        <button type="button" class="theme-btn" id="theme-btn" aria-label="Mudar para o tema escuro">
+          <i class="fa-solid fa-moon"></i><span class="theme-label">Modo escuro</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- CONTEÚDO PRINCIPAL -->
+    <main>
+      <div class="home" id="home-box">
+        <section class="home-hero">
+          <span class="home-kicker"><i class="fa-solid fa-bolt"></i> Caminhão Volkswagen</span>
+          <h1>Fusíveis VW 17-210</h1>
+          <p>Central de relés e fusíveis do caminhão, com o desenho da central e a posição de cada item.</p>
+          <div class="home-search">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <input type="search" id="home-search" placeholder="Buscar: luz de freio, buzina, farol, relé, 10A..." autocomplete="off" aria-label="Buscar fusível">
+            <div class="home-results" id="home-results" hidden></div>
+          </div>
+        </section>
+
+        <section class="home-stats">
+          <div><strong id="st-versoes">1</strong><span>Versão</span></div>
+          <div><strong id="st-caixas">1</strong><span>Central</span></div>
+          <div><strong id="st-fusiveis">18</strong><span>Fusíveis</span></div>
+        </section>
+
+        <h2 class="home-title">Escolha uma central</h2>
+        <div class="home-grid">
+          <div class="home-card" style="--c:#b45309">
+            <div class="home-card-icon"><i class="fa-solid fa-truck"></i></div>
+            <h3>VW 17-210</h3>
+            <p>Central de relés e fusíveis do caminhão, com o desenho da central e a posição de cada item.</p>
+            <div class="home-chips">
+              <a href="#vw-17-210/central">Central de relés e fusíveis</a>
+            </div>
+            <a class="home-card-more" href="#vw-17-210/central">Ver a central do 17-210 <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+          <div class="home-card" style="--c:#0284c7">
+            <div class="home-card-icon"><i class="fa-solid fa-circle-question"></i></div>
+            <h3>Como ler a tabela</h3>
+            <p>Cores por amperagem e o significado das siglas que a Toyota usa nas caixas.</p>
+            <div class="home-chips">
+              <a href="#ajuda/cores">Cores dos fusíveis</a>
+              <a href="#ajuda/siglas">Significado das siglas</a>
+            </div>
+            <a class="home-card-more" href="#ajuda/siglas">Ver as siglas <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </div>
+
+        <h2 class="home-title">Mais consultados</h2>
+        <div class="home-quick">
+          <a href="#vw-17-210/central/17"><i class="fa-solid fa-lightbulb"></i> Luz de freio</a>
+          <a href="#vw-17-210/central/8"><i class="fa-solid fa-bullhorn"></i> Buzinas</a>
+          <a href="#vw-17-210/central/18"><i class="fa-solid fa-triangle-exclamation"></i> Luzes de emergência</a>
+          <a href="#vw-17-210/central/21"><i class="fa-solid fa-gauge"></i> Tacógrafo</a>
+          <a href="#vw-17-210/central/r3"><i class="fa-solid fa-bolt"></i> Relé do farol alto</a>
+        </div>
+      </div>
+      <article class="page-card" id="page-card" hidden></article>
+    </main>
+
+    <!-- RODAPÉ -->
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <a href="#" class="logo"><i class="fa-solid fa-gears"></i><span>Guia de Fusíveis</span></a>
+          <p>Fusíveis e relés do caminhão Volkswagen 17-210.</p>
+        </div>
+        <div class="footer-col"><h4>VW 17-210</h4>
+          <a href="#vw-17-210/central">Central de relés e fusíveis</a></div>
+        <div class="footer-col"><h4>Ajuda</h4>
+          <a href="#ajuda/cores">Cores</a><a href="#ajuda/siglas">Siglas</a></div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026. Dados dos manuais e treinamentos dos fabricantes: confirme sempre na tampa da caixa do seu veículo.</span>
+        <a href="../index.html">Todos os veículos</a>
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- BOTÃO FLUTUANTE DE ROLAR PARA CIMA -->
+  <div class="floating-container">
+    <button class="float-btn" id="btn-top" title="Voltar ao Topo" aria-label="Voltar ao topo">
+      <i class="fa-solid fa-arrow-up"></i>
+    </button>
+  </div>
+
+  <!-- JAVASCRIPT (a ordem importa: base, dados, fusíveis, menu, página) -->
+  <script src="../comum/base.js" defer></script>
+  <script src="dados-vw-17-210.js" defer></script>
+  <script src="../comum/fusiveis.js" defer></script>
+  <script src="../comum/nav.js" defer></script>
+  <script src="../comum/site.js" defer></script>
+
+</body>
+</html>
